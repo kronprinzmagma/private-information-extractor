@@ -1,0 +1,41 @@
+Zürcher Kantonalbank ZKB
+Bahnhofstrasse 9, 8001 Zürich   |   www.zkb.ch
+KONTOAUSZUG
+Konto:        [IBAN]
+Kontoinhaber: Thomas Keller, Hauptstrasse 5, 5400 Baden
+Periode:      01.09.2025 – 30.09.2025
+Saldo 01.09.2025:    CHF 4'231.80 H
+Datum       Buchungstext                        Betrag       Saldo
+03.09.2025
+Lohneingang Muster AG
+CHF +5'800.00
+CHF 10'031.80
+05.09.2025
+DAUERAUFTRAG Miete
+CHF -1'950.00
+CHF 8'081.80
+10.09.2025
+TWINT Lidl Zürich
+CHF -84.60
+CHF 7'997.20
+12.09.2025
+Krankenkasse Helsana
+CHF -312.50
+CHF 7'684.70
+15.09.2025
+SBB Generalabonnement
+CHF -3'860.00
+CHF 3'824.70
+20.09.2025
+Migros Supermarkt
+CHF -147.35
+CHF 3'677.35
+25.09.2025
+E-Banking Überweisung
+CHF -500.00
+CHF 3'177.35
+30.09.2025
+Kontoabschluss Saldo
+CHF 3'177.35
+Saldo 30.09.2025:    CHF 3'177.35 H
+Bei Fragen: 0844 843 844  |  info@zkb.ch

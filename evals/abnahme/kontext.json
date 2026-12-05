@@ -1,0 +1,227 @@
+{
+  "ablage": [
+    {
+      "ordner": "01_Steuern-Behoerden",
+      "datei": "Feldmann-Treuhand-Brief-20240229.pdf"
+    },
+    {
+      "ordner": "01_Steuern-Behoerden",
+      "datei": "Feldmann-Treuhand-Rechnung-20240930.pdf"
+    },
+    {
+      "ordner": "02_Banken-Vorsorge",
+      "datei": "Bergbrunn-Hypothekarbank-Brief-20240302.pdf"
+    },
+    {
+      "ordner": "02_Banken-Vorsorge",
+      "datei": "Bergbrunn-Hypothekarbank-Rechnung-20241015.pdf"
+    },
+    {
+      "ordner": "02_Banken-Vorsorge",
+      "datei": "Roththal-Bank-Brief-20241202.pdf"
+    },
+    {
+      "ordner": "02_Banken-Vorsorge",
+      "datei": "Roththal-Bank-Rechnung-20240715.pdf"
+    },
+    {
+      "ordner": "02_Banken-Vorsorge",
+      "datei": "Steinbrugg-Sparkasse-Brief-20240902.pdf"
+    },
+    {
+      "ordner": "02_Banken-Vorsorge",
+      "datei": "Steinbrugg-Sparkasse-Rechnung-20240415.pdf"
+    },
+    {
+      "ordner": "03_Gesundheit-Krankenkasse",
+      "datei": "Zahnarztpraxis-Birkner-Brief-20240902.pdf"
+    },
+    {
+      "ordner": "03_Gesundheit-Krankenkasse",
+      "datei": "Zahnarztpraxis-Birkner-Rechnung-20240415.pdf"
+    },
+    {
+      "ordner": "04_Versicherungen",
+      "datei": "Pfister-Amrein-Marina-Brief-20241202.pdf"
+    },
+    {
+      "ordner": "04_Versicherungen",
+      "datei": "Pfister-Amrein-Marina-Rechnung-20240715.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Halbeisen-Haustechnik-Brief-20241202.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Halbeisen-Haustechnik-Rechnung-20240715.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Haldimann-Vermieter-Brief-20241202.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Haldimann-Vermieter-Rechnung-20240715.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Malerei-Rueegsegger-Ruegsegger-Brief-20240902.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Malerei-Rueegsegger-Ruegsegger-Rechnung-20240415.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Quellbach-Liegenschaftenverwaltung-Brief-20240902.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Quellbach-Liegenschaftenverwaltung-Rechnung-20240415.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Telekom-Bergwind-Brief-20240302.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Telekom-Bergwind-Rechnung-20241015.pdf"
+    },
+    {
+      "ordner": "06_Arbeit-Einkommen-Firma",
+      "datei": "Quellbach-Brief-20240602.pdf"
+    },
+    {
+      "ordner": "06_Arbeit-Einkommen-Firma",
+      "datei": "Quellbach-Rechnung-20240115.pdf"
+    },
+    {
+      "ordner": "07_Kinder-Bildung",
+      "datei": "Primarschule-Tannenau-Brief-20240602.pdf"
+    },
+    {
+      "ordner": "07_Kinder-Bildung",
+      "datei": "Primarschule-Tannenau-Rechnung-20240115.pdf"
+    },
+    {
+      "ordner": "07_Kinder-Bildung",
+      "datei": "Tagesfamilien-Roththal-Brief-20240602.pdf"
+    },
+    {
+      "ordner": "07_Kinder-Bildung",
+      "datei": "Tagesfamilien-Roththal-Rechnung-20240115.pdf"
+    },
+    {
+      "ordner": "08_Auto-Mobilitaet",
+      "datei": "Verkehrsverbund-Berg-Brief-20241202.pdf"
+    },
+    {
+      "ordner": "08_Auto-Mobilitaet",
+      "datei": "Verkehrsverbund-Berg-Rechnung-20240715.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Alpenkorb-Supermarkt-Brief-20240302.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Alpenkorb-Supermarkt-Rechnung-20241015.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Blumen-Lindenhof-Brief-20240602.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Blumen-Lindenhof-Rechnung-20240115.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Gemeindebibliothek-Hinterwald-Brief-20240302.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Gemeindebibliothek-Hinterwald-Rechnung-20241015.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Nordlicht-Reisen-Quittung-20240718.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Nordlicht-Reisen-Rechnung-20240312.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Northwind-Hosting-Brief-20240602.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Northwind-Hosting-Rechnung-20240115.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Rechnung-Brief-20240115.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Rechnung-Mahnung-20240220.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Waldkinder-Stiftung-Brief-20240902.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Waldkinder-Stiftung-Rechnung-20240415.pdf"
+    },
+    {
+      "ordner": "99_Sonstiges",
+      "datei": "Dokument-Kopie-20240410.pdf"
+    },
+    {
+      "ordner": "99_Sonstiges",
+      "datei": "Dokument-Scan-20240301.pdf"
+    },
+    {
+      "ordner": "99_Sonstiges",
+      "datei": "Mara-Notiz-Brief-20240302.pdf"
+    },
+    {
+      "ordner": "99_Sonstiges",
+      "datei": "Mara-Notiz-Rechnung-20241015.pdf"
+    },
+    {
+      "ordner": "99_Sonstiges",
+      "datei": "Sternwarte-Verein-Einladung-20241011.pdf"
+    },
+    {
+      "ordner": "99_Sonstiges",
+      "datei": "Sternwarte-Verein-Mitteilung-20240505.pdf"
+    }
+  ],
+  "aliase": {
+    "Armin Zumbach": "Zumbach-Armin",
+    "Bergsicht Garage": "Garage-Bergsicht",
+    "Dachdeckerei Wolfensperg": "Wolfensperg-Dachdeckerei",
+    "Florian Wuethrich": "Wuethrich-Florian",
+    "Gutenberg Verlag": "Gutenberg-Verlag",
+    "Hausratversicherung Weitblick": "Weitblick-Hausratversicherung",
+    "Hinterwald Elternverein": "Elternverein-Hinterwald",
+    "Janine Schneider Frei": "Frei-Schneider-Janine",
+    "Krankenkasse Bergbrunn": "Bergbrunn-Krankenkasse",
+    "Lindegger Praxis": "Praxis-Lindegger",
+    "Lindenmoos Turnverein": "Turnverein-Lindenmoos",
+    "Outdoor Greenfield": "Greenfield-Outdoor",
+    "Pensionskasse Roththal": "Roththal-Pensionskasse",
+    "Privatbank Eichenau": "Eichenau-Privatbank",
+    "Rapide Taxi": "Taxi-Rapide",
+    "Roththal Gemeindeverwaltung": "Gemeindeverwaltung-Roththal",
+    "Roththal Service": "Service-Roththal",
+    "Sparkasse Steinbrugg": "Steinbrugg-Sparkasse",
+    "Spesenabrechnung Rohner": "Rohner-Spesenabrechnung",
+    "Val Journal": "Journal-Val",
+    "Verlag Gutenberg": "Gutenberg-Verlag"
+  }
+}

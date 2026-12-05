@@ -1,0 +1,26 @@
+Taxi Rapide Bergbrunn
+
+Date
+Depart
+Arrivee
+Distance
+Tarif
+Pourboire
+
+Total payé
+
+Regu de course
+
+22.12.2025
+
+Gare
+
+Chemin des Roses 4
+8.6 km
+
+CHF 31.50
+
+CHF 3.50
+
+CHF 35.00
+

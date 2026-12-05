@@ -1,0 +1,29 @@
+Steinbrugg
+Sparkasse
+
+Kundin
+Tabea Rüegg-Hollinger
+
+Dorfplatz 5
+Steinbrugg
+
+Produkt
+Vorsorgekonto 3a
+
+Beginn 03.04.2019
+
+Jahresübersicht Vorsorgekonto 3a
+Steuerjahr 2025, erstellt am 09.01.2026
+
+Datum Buchungstext Betrag
+10.01.2025 Einzahlung 1500.00
+10.04.2025 Einzahlung 1'500.00
+10.07.2025 Einzahlung 1'500.00
+10.10.2025 Einzahlung 1'500.00
+31.12.2025 Zinsgutschrift 0.75 % 283.15
+"Saldo per 31.12.2025 ee. zu‘
+Saldo per 31.12.2028 : so
+
+Die Einzahlungen im Steuerjahr können Sie im Rahmen des Höchstbetrags vom
+steuerbaren Einkommen abziehen. Bitte legen Sie diese Bescheinigung Ihrer
+Steuererklärung bei.

@@ -1,0 +1,571 @@
+{
+  "schema": "dok-namer-eval-v1",
+  "cloud_safe": false,
+  "abnahme": false,
+  "notes": [
+    "Erfundene Dokumente; Soll je Bestandteil (Absender, Inhalt, Monat, Ordner).",
+    "Abnahme: nur Summen, PRUEFSUMME muss stimmen."
+  ],
+  "cases": [
+    {
+      "id": "entwicklung_001",
+      "file": "entwicklung_001.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Birkenhof",
+        "Kaeserei"
+      ],
+      "content_any": [
+        "Lohnausweis"
+      ],
+      "date": "20251231",
+      "ordner_any": [
+        "06_Arbeit-Einkommen-Firma"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_002",
+      "file": "entwicklung_002.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Seeblick",
+        "Genossenschaftsbank"
+      ],
+      "content_any": [
+        "Zinsausweis"
+      ],
+      "date": "20251231",
+      "ordner_any": [
+        "02_Banken-Vorsorge"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_003",
+      "file": "entwicklung_003.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Seeblick",
+        "Kranken"
+      ],
+      "content_any": [
+        "Praemienbescheinigung",
+        "Praemien"
+      ],
+      "date": "20260111",
+      "ordner_any": [
+        "03_Gesundheit-Krankenkasse"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_004",
+      "file": "entwicklung_004.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Bergfreunde"
+      ],
+      "content_any": [
+        "Spendenquittung",
+        "Spende"
+      ],
+      "date": "20251020",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges",
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_005",
+      "file": "entwicklung_005.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Eichenau",
+        "Elektrizitaetswerke"
+      ],
+      "content_any": [
+        "Stromrechnung"
+      ],
+      "date": "20251105",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_006",
+      "file": "entwicklung_006.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Buchhandlung",
+        "Lesemoos"
+      ],
+      "content_any": [
+        "Zahlungserinnerung",
+        "Mahnung"
+      ],
+      "date": "20260119",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_007",
+      "file": "entwicklung_007.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Klartel",
+        "Mobile"
+      ],
+      "content_any": [
+        "Mobilfunkrechnung",
+        "Rechnung"
+      ],
+      "date": "20251201",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_008",
+      "file": "entwicklung_008.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Gemeinde",
+        "Steinbrugg"
+      ],
+      "content_any": [
+        "Gebuehrenrechnung",
+        "Abfall",
+        "Rechnung"
+      ],
+      "date": "20250312",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie",
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_009",
+      "file": "entwicklung_009.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Mirjam"
+      ],
+      "content_any": [
+        "Brief",
+        "Kostenabrechnung"
+      ],
+      "date": "20260203",
+      "ordner_any": [
+        "99_Sonstiges",
+        "10_Persoenliches-Recht",
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_010",
+      "file": "entwicklung_010.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Schreinerei",
+        "Rothaus"
+      ],
+      "content_any": [
+        "Quittung"
+      ],
+      "date": "20250927",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie",
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_011",
+      "file": "entwicklung_011.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Frauenturnverein",
+        "Seeberg"
+      ],
+      "content_any": [
+        "Kassabericht"
+      ],
+      "date": "20250630",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_012",
+      "file": "entwicklung_012.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Dorfladen",
+        "Hinterbach"
+      ],
+      "content_any": [
+        "Kassenbon",
+        "Quittung"
+      ],
+      "date": "20251112",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_013",
+      "file": "entwicklung_013.txt",
+      "input_type": "text",
+      "sender_any": [
+        "ekz",
+        "elektrizitaetswerke"
+      ],
+      "content_any": [
+        "stromrechnung"
+      ],
+      "date": "20251115",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_014",
+      "file": "entwicklung_014.txt",
+      "input_type": "text",
+      "sender_any": [
+        "swisscom"
+      ],
+      "content_any": [
+        "rechnung"
+      ],
+      "date": "20251001",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_015",
+      "file": "entwicklung_015.txt",
+      "input_type": "text",
+      "sender_any": [
+        "zkb",
+        "zuercher-kantonalbank"
+      ],
+      "content_any": [
+        "kontoauszug"
+      ],
+      "date": "20250930",
+      "ordner_any": [
+        "02_Banken-Vorsorge"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_016",
+      "file": "entwicklung_016.txt",
+      "input_type": "text",
+      "sender_any": [
+        "helsana"
+      ],
+      "content_any": [
+        "praemienrechnung",
+        "pramienrechnung"
+      ],
+      "date": "20251120",
+      "ordner_any": [
+        "03_Gesundheit-Krankenkasse"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_017",
+      "file": "entwicklung_017.txt",
+      "input_type": "text",
+      "sender_any": [
+        "steueramt"
+      ],
+      "content_any": [
+        "steuerrechnung"
+      ],
+      "date": "20260328",
+      "ordner_any": [
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_018",
+      "file": "entwicklung_018.txt",
+      "input_type": "text",
+      "sender_any": [
+        "uster",
+        "steuerverwaltung"
+      ],
+      "content_any": [
+        "mahnung"
+      ],
+      "date": "20251203",
+      "ordner_any": [
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_019",
+      "file": "entwicklung_019.txt",
+      "input_type": "text",
+      "sender_any": [
+        "axa"
+      ],
+      "content_any": [
+        "praemienrechnung",
+        "pramienrechnung"
+      ],
+      "date": "20260101",
+      "ordner_any": [
+        "04_Versicherungen"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_020",
+      "file": "entwicklung_020.txt",
+      "input_type": "text",
+      "sender_any": [
+        "migros-bank"
+      ],
+      "content_any": [
+        "kreditkartenabrechnung"
+      ],
+      "date": "20251130",
+      "ordner_any": [
+        "02_Banken-Vorsorge"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_021",
+      "file": "entwicklung_021.txt",
+      "input_type": "text",
+      "sender_any": [
+        "zurich"
+      ],
+      "content_any": [
+        "motorfahrzeug",
+        "praemienrechnung",
+        "pramienrechnung"
+      ],
+      "date": "20251015",
+      "ordner_any": [
+        "04_Versicherungen",
+        "08_Auto-Mobilitaet"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_022",
+      "file": "entwicklung_022.txt",
+      "input_type": "text",
+      "sender_any": [
+        "postfinance"
+      ],
+      "content_any": [
+        "kontoauszug"
+      ],
+      "date": "20251231",
+      "ordner_any": [
+        "02_Banken-Vorsorge"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_023",
+      "file": "entwicklung_023.txt",
+      "input_type": "text",
+      "sender_any": [
+        "horgen"
+      ],
+      "content_any": [
+        "wasserrechnung"
+      ],
+      "date": "20251215",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie",
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_024",
+      "file": "entwicklung_024.txt",
+      "input_type": "text",
+      "sender_any": [
+        "raiffeisen"
+      ],
+      "content_any": [
+        "hypothekar",
+        "zinsabrechnung"
+      ],
+      "date": "20251001",
+      "ordner_any": [
+        "02_Banken-Vorsorge",
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_025",
+      "file": "entwicklung_025.txt",
+      "input_type": "text",
+      "sender_any": [
+        "ausgleichskasse"
+      ],
+      "content_any": [
+        "beitragsrechnung"
+      ],
+      "date": "20260115",
+      "ordner_any": [
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_026",
+      "file": "entwicklung_026.txt",
+      "input_type": "text",
+      "sender_any": [
+        "sbb"
+      ],
+      "content_any": [
+        "generalabonnement",
+        "erneuerungsrechnung"
+      ],
+      "date": "20251115",
+      "ordner_any": [
+        "08_Auto-Mobilitaet"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_027",
+      "file": "entwicklung_027.txt",
+      "input_type": "text",
+      "sender_any": [
+        "bildungsdirektion"
+      ],
+      "content_any": [
+        "schulgeldrechnung"
+      ],
+      "date": "20250820",
+      "ordner_any": [
+        "07_Kinder-Bildung"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_028",
+      "file": "entwicklung_028.txt",
+      "input_type": "text",
+      "sender_any": [
+        "css"
+      ],
+      "content_any": [
+        "leistungsabrechnung"
+      ],
+      "date": "20251105",
+      "ordner_any": [
+        "03_Gesundheit-Krankenkasse"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_029",
+      "file": "entwicklung_029.txt",
+      "input_type": "text",
+      "sender_any": [
+        "kuesnacht",
+        "kusnacht",
+        "gemeindeverwaltung"
+      ],
+      "content_any": [
+        "abfallgebuehrenrechnung",
+        "abfallgebuhrenrechnung"
+      ],
+      "date": "20251130",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie",
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_030",
+      "file": "entwicklung_030.txt",
+      "input_type": "text",
+      "sender_any": [
+        "pensionskasse",
+        "sbb"
+      ],
+      "content_any": [
+        "vorsorgeausweis"
+      ],
+      "date": "20251231",
+      "ordner_any": [
+        "02_Banken-Vorsorge"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_031",
+      "file": "entwicklung_031.txt",
+      "input_type": "text",
+      "sender_any": [
+        "wincasa"
+      ],
+      "content_any": [
+        "mietzinsrechnung"
+      ],
+      "date": "20251125",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "entwicklung_032",
+      "file": "entwicklung_032.txt",
+      "input_type": "text",
+      "sender_any": [
+        "strassenverkehrsamt",
+        "basel"
+      ],
+      "content_any": [
+        "motorfahrzeugsteuer",
+        "fahrzeugsteuer"
+      ],
+      "date": "20251205",
+      "ordner_any": [
+        "08_Auto-Mobilitaet",
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    }
+  ]
+}

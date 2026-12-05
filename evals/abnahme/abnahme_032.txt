@@ -1,0 +1,16 @@
+Service des eaux de Roththal Facture d'eau
+
+Client : Jean-Marc Dufaux-Lüthi Roththal, le 14 janvier 2026
+
+Désignation Quantité Montant CHF
+
+Consommation d'eau
+
+142 m3 198.80
+Taxe de base 60.00
+
+Eaux usées 142 m3
+
+Total à payer 415.00
+
+Numéro de facture W-30871. Merci de payer jusqu'au 13 février 2026.

@@ -1,0 +1,1537 @@
+{
+ "aufgenommen": "ac948e2 (vor dem Umbau auf LESER, Plan 03-05s)",
+ "seite": {
+  "sauber/vision": {
+   "art": "wenig_text",
+   "lesung": "vision",
+   "text": "Musterfirma AG\nRechnung Nummer 4711\nBetrag CHF 123.45\nZahlbar bis 31.12.2024\nFreundliche Gruesse aus Beispielstadt",
+   "woerter": 10,
+   "kandidaten": 11,
+   "drehung": 0,
+   "schraege": 0.0,
+   "quelle": "vision",
+   "konfidenz": [
+    1.0,
+    1.0
+   ],
+   "sauvola": null,
+   "kaesten": [
+    [
+     [
+      0.089,
+      0.096
+     ],
+     [
+      0.335,
+      0.096
+     ],
+     [
+      0.335,
+      0.116
+     ],
+     [
+      0.089,
+      0.116
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.154
+     ],
+     [
+      0.492,
+      0.154
+     ],
+     [
+      0.492,
+      0.178
+     ],
+     [
+      0.089,
+      0.178
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.212
+     ],
+     [
+      0.394,
+      0.212
+     ],
+     [
+      0.394,
+      0.235
+     ],
+     [
+      0.089,
+      0.235
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.268
+     ],
+     [
+      0.458,
+      0.268
+     ],
+     [
+      0.458,
+      0.287
+     ],
+     [
+      0.089,
+      0.287
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.325
+     ],
+     [
+      0.693,
+      0.325
+     ],
+     [
+      0.693,
+      0.349
+     ],
+     [
+      0.089,
+      0.349
+     ]
+    ]
+   ],
+   "zahlen": {}
+  },
+  "sauber/ohne_vision": {
+   "art": "text",
+   "lesung": "tesseract",
+   "text": "Musterfirma AG\nRechnung Nummer 4711\nBetrag CHF 123.45\nZahlbar bis 31.12.2024\nFreundliche Gruesse aus Beispielstadt",
+   "woerter": 15,
+   "kandidaten": 17,
+   "drehung": 0,
+   "schraege": 0.0,
+   "quelle": "tesseract",
+   "konfidenz": [
+    0.9,
+    0.8
+   ],
+   "sauvola": null,
+   "kaesten": [
+    [
+     [
+      0.1,
+      0.1
+     ],
+     [
+      0.5,
+      0.1
+     ],
+     [
+      0.5,
+      0.13
+     ],
+     [
+      0.1,
+      0.13
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.15
+     ],
+     [
+      0.5,
+      0.15
+     ],
+     [
+      0.5,
+      0.18
+     ],
+     [
+      0.1,
+      0.18
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.2
+     ],
+     [
+      0.5,
+      0.2
+     ],
+     [
+      0.5,
+      0.23
+     ],
+     [
+      0.1,
+      0.23
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.25
+     ],
+     [
+      0.5,
+      0.25
+     ],
+     [
+      0.5,
+      0.28
+     ],
+     [
+      0.1,
+      0.28
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.3
+     ],
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.5,
+      0.33
+     ],
+     [
+      0.1,
+      0.33
+     ]
+    ]
+   ],
+   "zahlen": {
+    "rueckfall_tesseract": 1,
+    "sauvola_besser": 0
+   }
+  },
+  "sauber/nur_tesseract": {
+   "art": "text",
+   "lesung": "tesseract",
+   "text": "Musterfirma AG\nRechnung Nummer 4711\nBetrag CHF 123.45\nZahlbar bis 31.12.2024\nFreundliche Gruesse aus Beispielstadt",
+   "woerter": 15,
+   "kandidaten": 17,
+   "drehung": 0,
+   "schraege": 0.0,
+   "quelle": "tesseract",
+   "konfidenz": [
+    0.9,
+    0.8
+   ],
+   "sauvola": null,
+   "kaesten": [
+    [
+     [
+      0.1,
+      0.1
+     ],
+     [
+      0.5,
+      0.1
+     ],
+     [
+      0.5,
+      0.13
+     ],
+     [
+      0.1,
+      0.13
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.15
+     ],
+     [
+      0.5,
+      0.15
+     ],
+     [
+      0.5,
+      0.18
+     ],
+     [
+      0.1,
+      0.18
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.2
+     ],
+     [
+      0.5,
+      0.2
+     ],
+     [
+      0.5,
+      0.23
+     ],
+     [
+      0.1,
+      0.23
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.25
+     ],
+     [
+      0.5,
+      0.25
+     ],
+     [
+      0.5,
+      0.28
+     ],
+     [
+      0.1,
+      0.28
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.3
+     ],
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.5,
+      0.33
+     ],
+     [
+      0.1,
+      0.33
+     ]
+    ]
+   ],
+   "zahlen": {
+    "sauvola_besser": 0
+   }
+  },
+  "schief/vision": {
+   "art": "wenig_text",
+   "lesung": "vision",
+   "text": "Musterfirma AG\nRechnung Nummer 4711\nBetrag CHF 123.45\nZahlbar bis 31.12.2024\nFreundliche Gruesse aus Beispielstadt",
+   "woerter": 10,
+   "kandidaten": 11,
+   "drehung": 0,
+   "schraege": 0.0,
+   "quelle": "vision",
+   "konfidenz": [
+    1.0,
+    1.0
+   ],
+   "sauvola": null,
+   "kaesten": [
+    [
+     [
+      0.089,
+      0.096
+     ],
+     [
+      0.335,
+      0.096
+     ],
+     [
+      0.335,
+      0.116
+     ],
+     [
+      0.089,
+      0.116
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.154
+     ],
+     [
+      0.492,
+      0.154
+     ],
+     [
+      0.492,
+      0.178
+     ],
+     [
+      0.089,
+      0.178
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.212
+     ],
+     [
+      0.394,
+      0.212
+     ],
+     [
+      0.394,
+      0.235
+     ],
+     [
+      0.089,
+      0.235
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.268
+     ],
+     [
+      0.458,
+      0.268
+     ],
+     [
+      0.458,
+      0.287
+     ],
+     [
+      0.089,
+      0.287
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.325
+     ],
+     [
+      0.693,
+      0.325
+     ],
+     [
+      0.693,
+      0.349
+     ],
+     [
+      0.089,
+      0.349
+     ]
+    ]
+   ],
+   "zahlen": {}
+  },
+  "schief/ohne_vision": {
+   "art": "text",
+   "lesung": "tesseract",
+   "text": "Musterfirma AG\nRechnung Nummer 4711\nBetrag CHF 123.45\nZahlbar bis 31.12.2024\nFreundliche Gruesse aus Beispielstadt",
+   "woerter": 15,
+   "kandidaten": 17,
+   "drehung": 0,
+   "schraege": -2.5,
+   "quelle": "tesseract",
+   "konfidenz": [
+    0.9,
+    0.8
+   ],
+   "sauvola": null,
+   "kaesten": [
+    [
+     [
+      0.1,
+      0.1
+     ],
+     [
+      0.5,
+      0.1
+     ],
+     [
+      0.5,
+      0.13
+     ],
+     [
+      0.1,
+      0.13
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.15
+     ],
+     [
+      0.5,
+      0.15
+     ],
+     [
+      0.5,
+      0.18
+     ],
+     [
+      0.1,
+      0.18
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.2
+     ],
+     [
+      0.5,
+      0.2
+     ],
+     [
+      0.5,
+      0.23
+     ],
+     [
+      0.1,
+      0.23
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.25
+     ],
+     [
+      0.5,
+      0.25
+     ],
+     [
+      0.5,
+      0.28
+     ],
+     [
+      0.1,
+      0.28
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.3
+     ],
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.5,
+      0.33
+     ],
+     [
+      0.1,
+      0.33
+     ]
+    ]
+   ],
+   "zahlen": {
+    "rueckfall_tesseract": 1,
+    "sauvola_besser": 0
+   }
+  },
+  "schief/nur_tesseract": {
+   "art": "text",
+   "lesung": "tesseract",
+   "text": "Musterfirma AG\nRechnung Nummer 4711\nBetrag CHF 123.45\nZahlbar bis 31.12.2024\nFreundliche Gruesse aus Beispielstadt",
+   "woerter": 15,
+   "kandidaten": 17,
+   "drehung": 0,
+   "schraege": -2.5,
+   "quelle": "tesseract",
+   "konfidenz": [
+    0.9,
+    0.8
+   ],
+   "sauvola": null,
+   "kaesten": [
+    [
+     [
+      0.1,
+      0.1
+     ],
+     [
+      0.5,
+      0.1
+     ],
+     [
+      0.5,
+      0.13
+     ],
+     [
+      0.1,
+      0.13
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.15
+     ],
+     [
+      0.5,
+      0.15
+     ],
+     [
+      0.5,
+      0.18
+     ],
+     [
+      0.1,
+      0.18
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.2
+     ],
+     [
+      0.5,
+      0.2
+     ],
+     [
+      0.5,
+      0.23
+     ],
+     [
+      0.1,
+      0.23
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.25
+     ],
+     [
+      0.5,
+      0.25
+     ],
+     [
+      0.5,
+      0.28
+     ],
+     [
+      0.1,
+      0.28
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.3
+     ],
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.5,
+      0.33
+     ],
+     [
+      0.1,
+      0.33
+     ]
+    ]
+   ],
+   "zahlen": {
+    "sauvola_besser": 0
+   }
+  },
+  "foto/vision": {
+   "art": "wenig_text",
+   "lesung": "vision",
+   "text": "Musterfirma AG\nRechnung Nummer 4711\nBetrag CHF 123.45\nZahlbar bis 31.12.2024\nFreundliche Gruesse aus Beispielstadt",
+   "woerter": 10,
+   "kandidaten": 11,
+   "drehung": 0,
+   "schraege": 0.0,
+   "quelle": "vision",
+   "konfidenz": [
+    1.0,
+    1.0
+   ],
+   "sauvola": null,
+   "kaesten": [
+    [
+     [
+      0.089,
+      0.096
+     ],
+     [
+      0.335,
+      0.096
+     ],
+     [
+      0.335,
+      0.116
+     ],
+     [
+      0.089,
+      0.116
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.154
+     ],
+     [
+      0.492,
+      0.154
+     ],
+     [
+      0.492,
+      0.178
+     ],
+     [
+      0.089,
+      0.178
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.212
+     ],
+     [
+      0.394,
+      0.212
+     ],
+     [
+      0.394,
+      0.235
+     ],
+     [
+      0.089,
+      0.235
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.268
+     ],
+     [
+      0.458,
+      0.268
+     ],
+     [
+      0.458,
+      0.287
+     ],
+     [
+      0.089,
+      0.287
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.325
+     ],
+     [
+      0.693,
+      0.325
+     ],
+     [
+      0.693,
+      0.349
+     ],
+     [
+      0.089,
+      0.349
+     ]
+    ]
+   ],
+   "zahlen": {}
+  },
+  "foto/ohne_vision": {
+   "art": "text",
+   "lesung": "tesseract",
+   "text": "Musterfirma AG\nRechnung Nummer 4711\nBetrag CHF 123.45\nZahlbar bis 31.12.2024\nFreundliche Gruesse aus Beispielstadt",
+   "woerter": 15,
+   "kandidaten": 17,
+   "drehung": 0,
+   "schraege": 0.0,
+   "quelle": "tesseract",
+   "konfidenz": [
+    0.9,
+    0.8
+   ],
+   "sauvola": null,
+   "kaesten": [
+    [
+     [
+      0.1,
+      0.1
+     ],
+     [
+      0.5,
+      0.1
+     ],
+     [
+      0.5,
+      0.13
+     ],
+     [
+      0.1,
+      0.13
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.15
+     ],
+     [
+      0.5,
+      0.15
+     ],
+     [
+      0.5,
+      0.18
+     ],
+     [
+      0.1,
+      0.18
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.2
+     ],
+     [
+      0.5,
+      0.2
+     ],
+     [
+      0.5,
+      0.23
+     ],
+     [
+      0.1,
+      0.23
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.25
+     ],
+     [
+      0.5,
+      0.25
+     ],
+     [
+      0.5,
+      0.28
+     ],
+     [
+      0.1,
+      0.28
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.3
+     ],
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.5,
+      0.33
+     ],
+     [
+      0.1,
+      0.33
+     ]
+    ]
+   ],
+   "zahlen": {
+    "rueckfall_tesseract": 1,
+    "sauvola_besser": 0
+   }
+  },
+  "foto/nur_tesseract": {
+   "art": "text",
+   "lesung": "tesseract",
+   "text": "Musterfirma AG\nRechnung Nummer 4711\nBetrag CHF 123.45\nZahlbar bis 31.12.2024\nFreundliche Gruesse aus Beispielstadt",
+   "woerter": 15,
+   "kandidaten": 17,
+   "drehung": 0,
+   "schraege": 0.0,
+   "quelle": "tesseract",
+   "konfidenz": [
+    0.9,
+    0.8
+   ],
+   "sauvola": null,
+   "kaesten": [
+    [
+     [
+      0.1,
+      0.1
+     ],
+     [
+      0.5,
+      0.1
+     ],
+     [
+      0.5,
+      0.13
+     ],
+     [
+      0.1,
+      0.13
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.15
+     ],
+     [
+      0.5,
+      0.15
+     ],
+     [
+      0.5,
+      0.18
+     ],
+     [
+      0.1,
+      0.18
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.2
+     ],
+     [
+      0.5,
+      0.2
+     ],
+     [
+      0.5,
+      0.23
+     ],
+     [
+      0.1,
+      0.23
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.25
+     ],
+     [
+      0.5,
+      0.25
+     ],
+     [
+      0.5,
+      0.28
+     ],
+     [
+      0.1,
+      0.28
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.3
+     ],
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.5,
+      0.33
+     ],
+     [
+      0.1,
+      0.33
+     ]
+    ]
+   ],
+   "zahlen": {
+    "sauvola_besser": 0
+   }
+  },
+  "basis/vision": {
+   "art": "wenig_text",
+   "lesung": "vision",
+   "text": "Musterfirma AG\nRechnung Nummer 4711\nBetrag CHF 123.45\nZahlbar bis 31.12.2024\nFreundliche Gruesse aus Beispielstadt",
+   "woerter": 10,
+   "kandidaten": 11,
+   "drehung": 0,
+   "schraege": 0.0,
+   "quelle": "vision",
+   "konfidenz": [
+    1.0,
+    1.0
+   ],
+   "sauvola": null,
+   "kaesten": [
+    [
+     [
+      0.089,
+      0.096
+     ],
+     [
+      0.335,
+      0.096
+     ],
+     [
+      0.335,
+      0.116
+     ],
+     [
+      0.089,
+      0.116
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.154
+     ],
+     [
+      0.492,
+      0.154
+     ],
+     [
+      0.492,
+      0.178
+     ],
+     [
+      0.089,
+      0.178
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.212
+     ],
+     [
+      0.394,
+      0.212
+     ],
+     [
+      0.394,
+      0.235
+     ],
+     [
+      0.089,
+      0.235
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.268
+     ],
+     [
+      0.458,
+      0.268
+     ],
+     [
+      0.458,
+      0.287
+     ],
+     [
+      0.089,
+      0.287
+     ]
+    ],
+    [
+     [
+      0.089,
+      0.325
+     ],
+     [
+      0.693,
+      0.325
+     ],
+     [
+      0.693,
+      0.349
+     ],
+     [
+      0.089,
+      0.349
+     ]
+    ]
+   ],
+   "zahlen": {}
+  },
+  "basis/ohne_vision": {
+   "art": "text",
+   "lesung": "tesseract",
+   "text": "Musterfirma AG\nRechnung Nummer 4711\nBetrag CHF 123.45\nZahlbar bis 31.12.2024\nFreundliche Gruesse aus Beispielstadt",
+   "woerter": 15,
+   "kandidaten": 17,
+   "drehung": 0,
+   "schraege": 0.0,
+   "quelle": "tesseract",
+   "konfidenz": [
+    0.9,
+    0.8
+   ],
+   "sauvola": null,
+   "kaesten": [
+    [
+     [
+      0.1,
+      0.1
+     ],
+     [
+      0.5,
+      0.1
+     ],
+     [
+      0.5,
+      0.13
+     ],
+     [
+      0.1,
+      0.13
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.15
+     ],
+     [
+      0.5,
+      0.15
+     ],
+     [
+      0.5,
+      0.18
+     ],
+     [
+      0.1,
+      0.18
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.2
+     ],
+     [
+      0.5,
+      0.2
+     ],
+     [
+      0.5,
+      0.23
+     ],
+     [
+      0.1,
+      0.23
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.25
+     ],
+     [
+      0.5,
+      0.25
+     ],
+     [
+      0.5,
+      0.28
+     ],
+     [
+      0.1,
+      0.28
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.3
+     ],
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.5,
+      0.33
+     ],
+     [
+      0.1,
+      0.33
+     ]
+    ]
+   ],
+   "zahlen": {
+    "rueckfall_tesseract": 1,
+    "sauvola_besser": 0
+   }
+  }
+ },
+ "wahl": {
+  "vision_besser": [
+   "vision",
+   {
+    "lesung": "vision",
+    "lesung_original": [
+     {
+      "seite": 1,
+      "urteil": "keine",
+      "guete": -10.0,
+      "woerter": 0
+     },
+     {
+      "seite": 2,
+      "urteil": "brauchbar",
+      "guete": 0.2,
+      "woerter": 20
+     }
+    ],
+    "lesungen": {
+     "tesseract": {
+      "grund": null,
+      "masse": [
+       {
+        "seite": 1,
+        "urteil": "brauchbar",
+        "guete": 0.2,
+        "woerter": 50
+       },
+       {
+        "seite": 2,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       }
+      ]
+     },
+     "vision": {
+      "grund": null,
+      "masse": [
+       {
+        "seite": 1,
+        "urteil": "sauber",
+        "guete": 1.2,
+        "woerter": 52
+       },
+       {
+        "seite": 2,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "gleichstand": [
+   "tesseract",
+   {
+    "lesung": "tesseract",
+    "lesung_original": [
+     {
+      "seite": 1,
+      "urteil": "keine",
+      "guete": -10.0,
+      "woerter": 0
+     },
+     {
+      "seite": 2,
+      "urteil": "brauchbar",
+      "guete": 0.2,
+      "woerter": 20
+     }
+    ],
+    "lesungen": {
+     "tesseract": {
+      "grund": null,
+      "masse": [
+       {
+        "seite": 1,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       },
+       {
+        "seite": 2,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       }
+      ]
+     },
+     "vision": {
+      "grund": null,
+      "masse": [
+       {
+        "seite": 1,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       },
+       {
+        "seite": 2,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "vision_durchgefallen": [
+   "tesseract",
+   {
+    "lesung": "tesseract",
+    "lesung_original": [
+     {
+      "seite": 1,
+      "urteil": "keine",
+      "guete": -10.0,
+      "woerter": 0
+     },
+     {
+      "seite": 2,
+      "urteil": "brauchbar",
+      "guete": 0.2,
+      "woerter": 20
+     }
+    ],
+    "lesungen": {
+     "tesseract": {
+      "grund": null,
+      "masse": [
+       {
+        "seite": 1,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       },
+       {
+        "seite": 2,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       }
+      ]
+     },
+     "vision": {
+      "grund": "pixel",
+      "masse": [
+       {
+        "seite": 1,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       },
+       {
+        "seite": 2,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "nur_vision_waehlbar": [
+   "vision",
+   {
+    "lesung": "vision",
+    "lesung_original": [
+     {
+      "seite": 1,
+      "urteil": "keine",
+      "guete": -10.0,
+      "woerter": 0
+     },
+     {
+      "seite": 2,
+      "urteil": "brauchbar",
+      "guete": 0.2,
+      "woerter": 20
+     }
+    ],
+    "lesungen": {
+     "tesseract": {
+      "grund": "pixel",
+      "masse": [
+       {
+        "seite": 1,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       },
+       {
+        "seite": 2,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       }
+      ]
+     },
+     "vision": {
+      "grund": null,
+      "masse": [
+       {
+        "seite": 1,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       },
+       {
+        "seite": 2,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "vision_unter_original": [
+   "tesseract",
+   {
+    "lesung": "tesseract",
+    "lesung_original": [
+     {
+      "seite": 1,
+      "urteil": "keine",
+      "guete": -10.0,
+      "woerter": 0
+     },
+     {
+      "seite": 2,
+      "urteil": "brauchbar",
+      "guete": 0.2,
+      "woerter": 20
+     }
+    ],
+    "lesungen": {
+     "tesseract": {
+      "grund": null,
+      "masse": [
+       {
+        "seite": 1,
+        "urteil": "brauchbar",
+        "guete": 0.2,
+        "woerter": 50
+       },
+       {
+        "seite": 2,
+        "urteil": "brauchbar",
+        "guete": 0.3,
+        "woerter": 50
+       }
+      ]
+     },
+     "vision": {
+      "grund": null,
+      "masse": [
+       {
+        "seite": 1,
+        "urteil": "sauber",
+        "guete": 1.9,
+        "woerter": 50
+       },
+       {
+        "seite": 2,
+        "urteil": "schlecht",
+        "guete": -0.1,
+        "woerter": 50
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "keiner": [
+   null,
+   {
+    "lesung": "original",
+    "lesung_original": [
+     {
+      "seite": 1,
+      "urteil": "keine",
+      "guete": -10.0,
+      "woerter": 0
+     },
+     {
+      "seite": 2,
+      "urteil": "brauchbar",
+      "guete": 0.2,
+      "woerter": 20
+     }
+    ],
+    "lesungen": {
+     "tesseract": {
+      "grund": "pixel",
+      "masse": [
+       {
+        "seite": 1,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       },
+       {
+        "seite": 2,
+        "urteil": "sauber",
+        "guete": 1.0,
+        "woerter": 50
+       }
+      ]
+     },
+     "vision": {
+      "grund": "ohne_vision",
+      "masse": []
+     }
+    }
+   }
+  ]
+ },
+ "messzeile": "Verbessern: dokumente=0 ersetzt=0 sauber=0→0 mittel=0→0 schlecht=0→0 gedreht=0 groesse_vorher=0 groesse_nachher=0 begradigt=0 zugeschnitten=0 verkleinert=0 gemischte_groessen=0→0 gemischte_ausrichtung=0→0 dpi_min=- verworfen_tinte_fehlt=0 verworfen_tinte_neu=0 verworfen_farbe=0 verworfen_ziffern=0 verworfen_ausrichtung=0 verworfen_groesse=0 verworfen_tinte_ausserhalb=0 lesung_vision=0 lesung_tesseract=0 lesung_original=0 metadaten=0 pdfa=0 schon_ocr_gebaut=0 schon_ocr_ersetzt=0 schon_ocr_belassen=0 osd_widerspruch=0 ohne_zweiten_renderer=0 mit_textschicht=0 abdeckung_min=-"
+}

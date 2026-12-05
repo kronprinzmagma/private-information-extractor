@@ -1,0 +1,36 @@
+# Lokale Modelle fuer das Benennen (Phase 02). Ein Modellwechsel ist eine Zeile: `gewaehlt`.
+# Leer = Regeln allein, kein Modell. Die gemeinsame Wahldatei (~/.config/lokales-modell/modell.toml,
+# Abschnitt [dok-namer] oder [standard]) und LOKALES_MODELL gehen vor; gelesen wird sie nur von Laeufen.
+
+gewaehlt = ""
+
+# Vorgaben fuer jedes Profil; ein Profil ueberschreibt nur, was es nennt.
+[standard]
+rollen = "chat"          # chat: system + user; nuextract: template + instructions + user
+format = true            # JSON-Schema als `format`; in der Probe (05) technisch zu pruefen
+think = false
+temperatur = 0
+num_ctx = 8192
+num_predict = 300
+zeitlimit_s = 180
+bild = true              # Bild der ersten Seite als Pfad mitsenden
+
+# Jedes Profil hat zwei Varianten fuer die Probe (05): mit und ohne `format`. Gewaehlt wird technisch nach Gueltigkeit.
+[profil."gemma4:12b-it-qat".varianten.mit_format]
+format = true
+[profil."gemma4:12b-it-qat".varianten.ohne_format]
+format = false
+
+# NuExtract: eigene Rollen (template, instructions); die Vorlage (verbatim-string, date, Wertelisten) entsteht aus
+# derselben Quelle wie das Schema.
+[profil."numind/nuextract3:Q6_K"]
+rollen = "nuextract"
+[profil."numind/nuextract3:Q6_K".varianten.mit_format]
+format = true
+[profil."numind/nuextract3:Q6_K".varianten.ohne_format]
+format = false
+
+[profil."qwen3-vl:8b-instruct".varianten.mit_format]
+format = true
+[profil."qwen3-vl:8b-instruct".varianten.ohne_format]
+format = false

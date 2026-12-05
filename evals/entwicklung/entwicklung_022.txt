@@ -1,0 +1,36 @@
+PostFinance AG
+Nordring 8, 3030 Bern   |   www.postfinance.ch
+KONTOAUSZUG
+IBAN: [IBAN]
+Kontoinhaber: Daniela Wirth, Bahnhofplatz 1, 2500 Biel/Bienne
+Auszugsnummer: 12  |  Datum: 31.12.2025
+Datum       Text                                    Betrag      Saldo
+01.12.2025
+Saldo Vortrag
+CHF 1'842.55
+03.12.2025
+Lohngutschrift
++4'200.00
+CHF 6'042.55
+05.12.2025
+E-Rechnung EKZ Strom
+-388.40
+CHF 5'654.15
+10.12.2025
+Dauerauftrag Elternteil
+-500.00
+CHF 5'154.15
+15.12.2025
+TWINT Coop
+-123.75
+CHF 5'030.40
+20.12.2025
+Krankenkasse Concordia
+-298.00
+CHF 4'732.40
+31.12.2025
+Abschluss Kontogebühr
+-5.00
+CHF 4'727.40
+Saldo 31.12.2025: CHF 4'727.40
+Telefon: 0848 888 710   |   info@postfinance.ch

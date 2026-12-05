@@ -1,0 +1,15 @@
+LOHNAUSWEIS
+
+Form. 11 - Jahr 2025
+
+Arbeitgeberin: Birkenhof Käserei AG, Tannenau
+Angestellter: Marco Eschbacher
+Eintritt 01.01.2025 — Austritt 31.12.2025
+
+| Izum. Position | CHF
+1 Lohn | 72'300.00 |
+8 Bruttolohn total | 72'300.00
+9 AHVIV/EO/ALV | 4601.78
+10.1 BVG-Beiträge | 3615.00
+11 Nettolohn | 64083.22
+
