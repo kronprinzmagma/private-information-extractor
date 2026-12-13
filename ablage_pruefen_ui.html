@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Referenzordner prüfen</title>
+<style nonce="{{NONCE}}">
+  *{box-sizing:border-box}
+  body{font:14px/1.45 -apple-system,system-ui,sans-serif;margin:0;background:#f4f4f5;color:#1c1c1e}
+  header{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid #d4d4d8;padding:10px 20px;
+         display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+  header h1{font-size:16px;margin:0}
+  #zaehler{font-weight:600}
+  main{max-width:1180px;margin:0 auto;padding:12px 20px 60vh}
+  #anleitung{color:#52525b;margin:6px 0 14px}
+  .karte{background:#fff;border:1px solid #d4d4d8;border-left:6px solid #d97706;border-radius:8px;padding:14px;
+         margin:0 0 14px;display:flex;gap:18px;scroll-margin-top:70px;flex-wrap:wrap}
+  .karte.korrigiert{border-left-color:#2563eb}.karte.bestaetigt{border-left-color:#15803d}
+  .karte.ausgenommen,.karte.duplikat{border-left-color:#a1a1aa;color:#52525b}
+  .karte.aktiv{box-shadow:0 0 0 3px #fbbf24}
+  .bildteil{width:330px;max-width:100%;text-align:center}
+  .bildteil img{width:100%;max-height:480px;object-fit:contain;border:1px solid #e4e4e7;background:#fafafa;
+                cursor:zoom-in}
+  .bildteil.gross{width:100%}.bildteil.gross img{max-height:none;cursor:zoom-out}
+  .blaettern{display:flex;gap:10px;justify-content:center;align-items:center;margin-top:6px}
+  .angaben{flex:1;min-width:380px}
+  .abzeichen{display:inline-block;border-radius:99px;padding:2px 10px;font-weight:600;background:#fef3c7}
+  .bestaetigt .abzeichen{background:#dcfce7}.korrigiert .abzeichen{background:#dbeafe}
+  .grund{background:#fffbeb;border:1px solid #fcd34d;border-radius:6px;padding:8px 10px;margin:10px 0}
+  label{display:block;font-weight:600;margin:10px 0 3px}
+  input,select{font:inherit;width:100%;padding:6px 8px;border:1px solid #a1a1aa;border-radius:6px;background:#fff}
+  input:disabled,select:disabled{background:#f4f4f5;color:#52525b}
+  .neuordner{margin-top:6px}
+  .knoepfe{display:flex;gap:10px;margin:14px 0 6px;align-items:center;flex-wrap:wrap}
+  button{font:inherit;padding:7px 16px;border-radius:6px;border:1px solid #a1a1aa;background:#fff;cursor:pointer}
+  button.ja{background:#15803d;border-color:#15803d;color:#fff}
+  button.neu{background:#2563eb;border-color:#2563eb;color:#fff}
+  button:disabled{opacity:.4;cursor:default}
+  .leise{color:#52525b;font-size:13px;overflow-wrap:anywhere}
+  .meldung{margin:6px 0;font-weight:600;overflow-wrap:anywhere}.meldung.fehler{color:#b91c1c}
+  #fehlerzeile{color:#b91c1c;font-weight:600}
+  .erklaerung{color:#52525b;font-size:13px;margin:0 0 4px}
+  .kennzeichen{font-weight:400;font-size:12px;color:#52525b;border:1px solid #d4d4d8;border-radius:10px;
+    padding:0 7px;margin-left:6px;white-space:nowrap}
+  .nachfrage{background:#eff6ff;border:1px solid #93c5fd;border-radius:6px;padding:8px 10px;margin:10px 0}
+  header label.filter{display:flex;gap:6px;margin:0;font-weight:400;align-items:center}
+  header label.filter[hidden]{display:none}
+  header label.filter input{width:auto}
+</style>
+</head>
+<body data-token="{{TOKEN}}">
+<header>
+  <h1 id="titel">Referenzordner prüfen</h1>
+  <span id="zaehler">lädt …</span>
+  <button id="weiter" type="button">nächstes offenes</button>
+  <label for="filter" class="filter"><input id="filter" type="checkbox">nur Nacharbeit</label>
+  <span id="fehlerzeile"></span>
+</header>
+<main>
+  <p id="anleitung">Stimmen Name und Ort: <b>✓ stimmt</b>. Sonst Name oder Zielordner ändern und <b>übernehmen</b>
+    (benennt um bzw. verschiebt die Datei und bestätigt sie). Nichts wird überschrieben oder gelöscht. Fertig bist du
+    bei «offen 0». Beenden: im Terminal Ctrl+C.</p>
+  <div id="karten"></div>
+</main>
+<script nonce="{{NONCE}}">
+"use strict";
+const TOKEN = document.body.dataset.token;
+const TEXT = {offen: "offen", korrigiert: "korrigiert", bestaetigt: "bestätigt", ausgenommen: "ausgenommen",
+              duplikat: "Duplikat (archiviert)"};
+let stand = null, aktiv = null, beschaeftigt = false;
+const elemente = new Map();
+
+function el(art, eigenschaften = {}, ...kinder) {
+  const e = document.createElement(art);
+  for (const [k, v] of Object.entries(eigenschaften)) e[k] = v;
+  e.append(...kinder.filter(k => k !== null && k !== undefined));
+  return e;
+}
+
+async function rufe(weg, koerper) {
+  const optionen = {headers: {"X-Pruef-Token": TOKEN}, cache: "no-store"};
+  if (koerper) {
+    optionen.method = "POST";
+    optionen.headers["Content-Type"] = "application/json";
+    optionen.body = JSON.stringify(koerper);
+  }
+  let antwort;
+  try { antwort = await fetch(weg, optionen); }
+  catch (_) { throw new Error("Der Server antwortet nicht. Läuft «pruefen-ui» im Terminal noch?"); }
+  const daten = await antwort.json();
+  if (!antwort.ok) throw new Error(daten.fehler || "Fehler " + antwort.status);
+  return daten;
+}
+
+function zaehler() {
+  const nachfragen = stand.testset ? `, davon Nachfragen ${stand.offen_nachfrage}` : "";
+  document.getElementById("zaehler").textContent = `offen ${stand.offen} von ${stand.gesamt}${nachfragen}`;
+}
+
+// 03-05v (alle Modi): zu jedem Feld ein Satz, wofür es dient und was danach passiert, und genau ein Kennzeichen
+// («nötig», «darf leer bleiben» oder «nur Anzeige»)
+function erklaerung(feld) {
+  return el("p", {className: "erklaerung", textContent: stand.erklaerung[feld]});
+}
+
+function beschriftung(text, feld, fuer = "") {
+  const marke = el("span", {className: "kennzeichen", textContent: stand.kennzeichen[feld]});
+  return el("label", {textContent: text, htmlFor: fuer}, marke);
+}
+
+function filtern() {
+  const nur = document.getElementById("filter").checked;
+  for (const k of stand.karten) elemente.get(k.dokument).hidden = nur && k.status !== "nacharbeit";
+}
+
+function bildteil(k) {
+  const teil = el("div", {className: "bildteil"});
+  if (!k.seiten.length) { teil.append(el("p", {className: "leise", textContent: "keine Vorschau"})); return teil; }
+  let i = 0;
+  const bild = el("img", {alt: "Vorschau", loading: "lazy", title: "Klicken zum Vergrössern"});
+  const wo = el("span", {className: "leise"});
+  const zurueck = el("button", {type: "button", textContent: "‹", title: "vorige Seite"});
+  const vor = el("button", {type: "button", textContent: "›", title: "nächste Seite"});
+  const zeige = () => {
+    bild.src = `/bild/${k.dokument}/${k.seiten[i]}`;
+    wo.textContent = `Seite ${k.seiten[i]} (${i + 1} von ${k.seiten.length})`;
+    zurueck.disabled = i === 0;
+    vor.disabled = i === k.seiten.length - 1;
+  };
+  zurueck.onclick = () => { i -= 1; zeige(); };
+  vor.onclick = () => { i += 1; zeige(); };
+  bild.onclick = () => teil.classList.toggle("gross");
+  teil.append(bild);
+  if (k.seiten.length > 1) teil.append(el("div", {className: "blaettern"}, zurueck, wo, vor));
+  zeige();
+  return teil;
+}
+
+function karte(k, meldung = "", fehler = false) {
+  const kasten = el("section", {className: `karte ${k.zustand}`});
+  const angaben = el("div", {className: "angaben"});
+  angaben.append(el("span", {className: "abzeichen", textContent: TEXT[k.zustand] || k.zustand}));
+  if (k.grund_text && k.zustand === "offen") angaben.append(el("div", {className: "grund", textContent: k.grund_text}));
+
+  const name = el("input", {type: "text", value: k.name, spellcheck: false, disabled: !k.darf_aendern,
+                            id: `name-${k.dokument}`});
+  if (k.nachfrage_hinweis) angaben.append(el("div", {className: "nachfrage", textContent: k.nachfrage_hinweis}));
+  if (k.fehlt && k.fehlt.length) {
+    angaben.append(el("div", {className: "grund", textContent: `fehlt: ${k.fehlt.join(", ")}`}));
+  }
+  angaben.append(beschriftung("Name", "name", name.id), erklaerung("name"), name,
+    el("p", {className: "erklaerung", textContent:
+      `Zeitraum im Namen: ${stand.kennzeichen.zeitraum}, wenn das Dokument für keinen Zeitraum gilt.`}));
+
+  const thema = el("select", {disabled: !k.darf_aendern});
+  thema.append(el("option", {value: "", textContent: "— wählen —"}));
+  const themen = [...stand.themenordner];
+  if (k.ort.themenordner && !themen.includes(k.ort.themenordner)) themen.push(k.ort.themenordner);
+  for (const t of themen) thema.append(el("option", {value: t, textContent: t}));
+  thema.value = k.ort.themenordner;
+  const absenderwahl = el("select", {disabled: !k.darf_aendern, title: "Absender-Ordner"});
+  const absenderneu = el("input", {type: "text", spellcheck: false, autocomplete: "off", hidden: true,
+                                   placeholder: "Name des neuen Ordners", className: "neuordner"});
+  let eigen = false;                                  // «neuer Ordner …» gewählt
+  const absender = () => (eigen ? absenderneu.value : absenderwahl.value);
+  const NEU = "/neu";                                 // kein gültiger Ordnername, darum eindeutig
+  const fuelle = wert => {                            // die Ordner des gewählten Themenordners
+    const namen = stand.unterordner[thema.value] || [];
+    const eintraege = [el("option", {value: "", textContent: "— wählen —"})];
+    if (wert && !namen.includes(wert)) {
+      eintraege.push(el("option", {value: wert, textContent: `${wert} (wird neu angelegt)`}));
+    }
+    eintraege.push(...namen.map(n => el("option", {value: n, textContent: n})));
+    eintraege.push(el("option", {value: NEU, textContent: "+ neuer Ordner …"}));
+    absenderwahl.replaceChildren(...eintraege);
+    absenderwahl.value = wert;
+    eigen = false;
+    absenderneu.hidden = true;
+    absenderneu.value = "";
+  };
+  const listen = () => {                             // im Steuerordner gibt es keinen Absender-Ordner
+    absenderwahl.disabled = !k.darf_aendern || thema.value === stand.steuerordner;
+  };
+  angaben.append(el("div", {},
+    el("div", {}, beschriftung("Zielordner", "themenordner"), erklaerung("themenordner"), thema),
+    el("div", {}, beschriftung("Absender-Ordner", "absender"), erklaerung("absender"), absenderwahl, absenderneu),
+    el("div", {}, beschriftung("Dokumentjahr", "dokumentjahr"), erklaerung("dokumentjahr"),
+       el("output", {textContent: k.dokumentjahr || "–", title: "aus dem Datum (Abrechnung: Ende des Zeitraums)"}))));
+
+  const ja = el("button", {type: "button", className: "ja", textContent: "✓ stimmt"});
+  const uebernehmen = el("button", {type: "button", className: "neu", textContent: "übernehmen"});
+  const verwerfen = el("button", {type: "button", textContent: "Eingaben verwerfen", hidden: true});
+  const hinweis = el("p", {className: "meldung" + (fehler ? " fehler" : ""), textContent: meldung});
+  const geaendert = () => name.value !== k.name || thema.value !== k.ort.themenordner
+    || absender() !== k.ort.absender;
+  const knoepfe = () => {
+    listen();
+    const g = geaendert();
+    ja.disabled = beschaeftigt || !k.darf_stimmen || g || k.zustand !== "offen";
+    ja.title = g ? "Du hast etwas geändert: «übernehmen» drücken." : k.sperrgrund;
+    uebernehmen.disabled = beschaeftigt || !k.darf_aendern || (k.darf_stimmen && !g);
+    verwerfen.hidden = !g;
+    kasten.dataset.geaendert = g ? "1" : "";
+  };
+  for (const feld of [name, absenderneu]) { feld.oninput = knoepfe; feld.onchange = knoepfe; }
+  thema.onchange = () => {                            // anderer Themenordner: denselben Absender behalten, wenn es geht
+    fuelle(thema.value === stand.steuerordner ? "" : absender() || k.ort.absender);
+    knoepfe();
+  };
+  absenderwahl.onchange = () => {
+    eigen = absenderwahl.value === NEU;
+    absenderneu.hidden = !eigen;
+    if (eigen) absenderneu.focus();
+    knoepfe();
+  };
+  fuelle(k.ort.absender);
+  verwerfen.onclick = () => ersetze(k);
+  const sende = async weg => {
+    if (beschaeftigt) return;
+    beschaeftigt = true;
+    ja.disabled = uebernehmen.disabled = true;
+    hinweis.className = "meldung";
+    hinweis.textContent = "wird ausgeführt … (die Ablage und die Sicherung werden geprüft)";
+    const auftrag = {dokument: k.dokument, erwartet: k.pfad, name: name.value, themenordner: thema.value,
+                     absender: absender()};
+    try {
+      const antwort = await rufe(weg, auftrag);
+      beschaeftigt = false;
+      Object.assign(stand, {offen: antwort.offen, gesamt: antwort.gesamt, themenordner: antwort.themenordner,
+                            unterordner: antwort.unterordner});
+      stand.karten[stand.karten.findIndex(x => x.dokument === k.dokument)] = antwort.karte;
+      zaehler();
+      ersetze(antwort.karte, antwort.meldung);
+    } catch (e) {
+      beschaeftigt = false;
+      hinweis.className = "meldung fehler";
+      hinweis.textContent = e.message;
+      knoepfe();
+      try {                                   // Hat sich der Stand geändert, zeigt die Karte den neuen.
+        const neu = await rufe("/api/stand");
+        const frisch = neu.karten.find(x => x.dokument === k.dokument);
+        if (frisch && (frisch.pfad !== k.pfad || frisch.zustand !== k.zustand)) {
+          stand = neu; zaehler(); ersetze(frisch, e.message, true);
+        }
+      } catch (_) { /* die erste Meldung bleibt stehen */ }
+    }
+    for (const [id, anderer] of elemente) if (id !== k.dokument) anderer.pruefe();
+  };
+  ja.onclick = () => sende("/api/stimmt");
+  uebernehmen.onclick = () => sende("/api/uebernehmen");
+  angaben.append(el("div", {className: "knoepfe"}, ja, uebernehmen, verwerfen), hinweis);
+  if (k.sperrgrund) angaben.append(el("p", {className: "leise", textContent: k.sperrgrund}));
+
+  const zeilen = [`Jetzt: ${k.pfad || "—"}`];
+  if (!stand.testset) zeilen.push(`Vor dem Durchlauf: ${k.vorher || "—"}`);
+  const felder = Object.entries(k.felder).map(([f, w]) => `${f}: ${w}`).join(" · ");
+  if (felder) zeilen.push(`Erkannt: ${felder}`);
+  const geprueft = Object.entries(k.bestaetigt).map(([f, w]) => `${f} ${w}`).join(", ");
+  if (geprueft) zeilen.push(`Geprüft: ${geprueft}`);
+  if (k.hinweise.length) zeilen.push(`Hinweis: ${k.hinweise.join(", ")}`);
+  angaben.append(...zeilen.map(z => el("div", {className: "leise", textContent: z})));
+
+  kasten.append(bildteil(k), angaben);
+  kasten.pruefe = knoepfe;
+  knoepfe();
+  return kasten;
+}
+
+function ersetze(k, meldung = "", fehler = false) {
+  const alt = elemente.get(k.dokument);
+  const neu = karte(k, meldung, fehler);
+  if (aktiv === k.dokument) neu.classList.add("aktiv");
+  alt.replaceWith(neu);
+  elemente.set(k.dokument, neu);
+  filtern();
+}
+
+function naechstes() {
+  const sichtbar = stand.karten.filter(k => k.zustand === "offen" && !elemente.get(k.dokument).hidden);
+  if (!sichtbar.length) {
+    document.getElementById("fehlerzeile").textContent =
+      stand.offen ? "Kein offenes Dokument unter diesem Filter." : "Alles geprüft.";
+    return;
+  }
+  document.getElementById("fehlerzeile").textContent = "";
+  const alle = stand.karten.map(k => k.dokument);
+  const ab = alle.indexOf(aktiv);
+  const ziel = sichtbar.find(k => alle.indexOf(k.dokument) > ab) || sichtbar[0];
+  if (aktiv && elemente.has(aktiv)) elemente.get(aktiv).classList.remove("aktiv");
+  aktiv = ziel.dokument;
+  const e = elemente.get(aktiv);
+  e.classList.add("aktiv");
+  e.scrollIntoView({behavior: "smooth", block: "start"});
+}
+
+window.addEventListener("beforeunload", e => {
+  if (beschaeftigt || [...elemente.values()].some(x => x.dataset.geaendert)) e.preventDefault();
+});
+document.getElementById("weiter").onclick = naechstes;
+document.getElementById("filter").onchange = filtern;
+
+rufe("/api/stand").then(daten => {
+  stand = daten;
+  const titel = stand.testset ? "Testset prüfen" : `Referenzordner prüfen: ${stand.referenz}`;
+  document.getElementById("titel").textContent = titel;
+  if (stand.testset) {
+    document.title = titel;
+    document.querySelector("header label.filter").hidden = true;
+    document.getElementById("anleitung").append(" Zuerst kommen die neuen Dokumente, danach die Nachfragen. Du "
+      + "kannst jederzeit aufhören; Erledigtes bleibt gespeichert, den Rest kannst du ein anderes Mal prüfen.");
+  }
+  const liste = document.getElementById("karten");
+  for (const k of stand.karten) {
+    const e = karte(k);
+    elemente.set(k.dokument, e);
+    liste.append(e);
+  }
+  zaehler();
+  filtern();
+}).catch(e => { document.getElementById("fehlerzeile").textContent = e.message; });
+</script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+{
+  "ablage": [
+    {
+      "ordner": "01_Steuern-Behoerden",
+      "datei": "Ausgleichskasse-Brief-20240602.pdf"
+    },
+    {
+      "ordner": "01_Steuern-Behoerden",
+      "datei": "Ausgleichskasse-Rechnung-20240115.pdf"
+    },
+    {
+      "ordner": "01_Steuern-Behoerden",
+      "datei": "Feldmann-Treuhand-Brief-20240229.pdf"
+    },
+    {
+      "ordner": "01_Steuern-Behoerden",
+      "datei": "Feldmann-Treuhand-Rechnung-20240930.pdf"
+    },
+    {
+      "ordner": "02_Banken-Vorsorge",
+      "datei": "Postfinance-Brief-20240302.pdf"
+    },
+    {
+      "ordner": "02_Banken-Vorsorge",
+      "datei": "Postfinance-Rechnung-20241015.pdf"
+    },
+    {
+      "ordner": "03_Gesundheit-Krankenkasse",
+      "datei": "Css-Brief-20240902.pdf"
+    },
+    {
+      "ordner": "03_Gesundheit-Krankenkasse",
+      "datei": "Css-Rechnung-20240415.pdf"
+    },
+    {
+      "ordner": "03_Gesundheit-Krankenkasse",
+      "datei": "Helsana-Brief-20240902.pdf"
+    },
+    {
+      "ordner": "03_Gesundheit-Krankenkasse",
+      "datei": "Helsana-Rechnung-20240415.pdf"
+    },
+    {
+      "ordner": "04_Versicherungen",
+      "datei": "Axa-Brief-20241202.pdf"
+    },
+    {
+      "ordner": "04_Versicherungen",
+      "datei": "Axa-Rechnung-20240715.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Ekz-Elektrizitaetswerke-Brief-20240602.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Ekz-Elektrizitaetswerke-Rechnung-20240115.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Klartel-Mobile-Brief-20241202.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Klartel-Mobile-Rechnung-20240715.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Schreinerei-Rothaus-Brief-20240302.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Schreinerei-Rothaus-Rechnung-20241015.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Wincasa-Brief-20241202.pdf"
+    },
+    {
+      "ordner": "05_Wohnen-Haushalt-Energie",
+      "datei": "Wincasa-Rechnung-20240715.pdf"
+    },
+    {
+      "ordner": "06_Arbeit-Einkommen-Firma",
+      "datei": "Birkenhof-Kaeserei-Brief-20240602.pdf"
+    },
+    {
+      "ordner": "06_Arbeit-Einkommen-Firma",
+      "datei": "Birkenhof-Kaeserei-Rechnung-20240115.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Bergfreunde-Brief-20240902.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Bergfreunde-Rechnung-20240415.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Nordlicht-Reisen-Quittung-20240718.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Nordlicht-Reisen-Rechnung-20240312.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Rechnung-Brief-20240115.pdf"
+    },
+    {
+      "ordner": "09_Einkaeufe-Mitgliedschaften",
+      "datei": "Rechnung-Mahnung-20240220.pdf"
+    },
+    {
+      "ordner": "99_Sonstiges",
+      "datei": "Dokument-Kopie-20240410.pdf"
+    },
+    {
+      "ordner": "99_Sonstiges",
+      "datei": "Dokument-Scan-20240301.pdf"
+    },
+    {
+      "ordner": "99_Sonstiges",
+      "datei": "Sternwarte-Verein-Einladung-20241011.pdf"
+    },
+    {
+      "ordner": "99_Sonstiges",
+      "datei": "Sternwarte-Verein-Mitteilung-20240505.pdf"
+    }
+  ],
+  "aliase": {
+    "Basel Strassenverkehrsamt": "Strassenverkehrsamt-Basel",
+    "Elektrizitaetswerke Eichenau": "Eichenau-Elektrizitaetswerke",
+    "Gemeindeverwaltung Kusnacht Kuesnacht": "Kuesnacht-Kusnacht-Gemeindeverwaltung",
+    "Genossenschaftsbank Seeblick": "Seeblick-Genossenschaftsbank",
+    "Gutenberg Verlag": "Gutenberg-Verlag",
+    "Seeberg Frauenturnverein": "Frauenturnverein-Seeberg",
+    "Steinbrugg Gemeinde": "Gemeinde-Steinbrugg",
+    "Verlag Gutenberg": "Gutenberg-Verlag",
+    "bank Migros": "Migros-bank"
+  }
+}

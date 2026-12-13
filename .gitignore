@@ -1,0 +1,39 @@
+# Secrets
+.env
+.env.local
+ANTHROPIC_API_KEY
+
+# Persönliche Blocklist (nie committen)
+redact-names.txt
+ausgangssperre.local.yaml
+
+# Lauf-Artefakte und echte Dokumente
+dok-namer-report.md
+dok-namer-eval-report.md
+dok-namer-log.jsonl
+dok-namer-*.csv
+dok-namer-*.json
+dok-namer-*.jsonl
+dok-namer-*-report.md
+inbox/
+lokal/
+test-scans/
+eval-real-samples/
+categories.yaml
+absender.yaml
+*.pdf
+.coverage
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# OS
+.DS_Store
+.idea/
+.vscode/

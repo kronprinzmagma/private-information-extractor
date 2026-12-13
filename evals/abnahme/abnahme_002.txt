@@ -1,0 +1,22 @@
+HINTERWALD GARTENBAU GMBH - LOHNBUCHHALTUNG
+Lohnausweis Teilzeitpensum 55 %
+
+Mitarbeiterin: Jelena Brüsewitz
+
+Eintritt: 01.03.2025
+
+Austritt: 31.12.2025
+
+Abrechnung erstellt: 22.01.2026
+
+Ziff Position Betrag CHF
+1 Lohn 10 Monate 40'800.00
+> Familienzulage 450.00
+8 BRUTTOLOHN 41'250.00
+9 AHV/IV/EO/ALV 2186.25
+10.1 Pensionskasse 1'650.00
+11 NETTOLOHN 37'413.75
+12 Weitere Leistungen 0.00
+
+Hinweis: Der Lohn wurde nicht an der Quelle besteuert. Die Mitarbeiterin ist in der Schweiz
+niedergelassen.

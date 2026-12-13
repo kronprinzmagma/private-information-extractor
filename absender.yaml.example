@@ -1,0 +1,15 @@
+# Feste Absender-Schreibweisen fuer dok-namer.
+# Als absender.yaml in den Quellordner kopieren (oder per --senders angeben).
+# Hat Vorrang vor den Schreibweisen, die schon in done/ liegen.
+#
+# name:    Schreibweise im Dateinamen
+# aliases: weitere Namen, die auf diese Schreibweise abgebildet werden
+#          (Gross-/Kleinschreibung, Umlaute, AG/GmbH und Bindestriche zaehlen nicht)
+
+- name: ZKB
+  aliases:
+    - Zuercher Kantonalbank
+- name: Steueramt-Zuerich
+  aliases:
+    - Kantonales Steueramt Zuerich
+- EKZ

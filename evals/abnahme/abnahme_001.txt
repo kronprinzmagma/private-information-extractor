@@ -1,0 +1,21 @@
+Lohnausweis / Rentenbescheinigung Formular 11
+
+‚Arbeitgeber Arbeitnehmer
+Quellbach Treuhand AG Ivo Dornegger
+Mühlegasse 12, Tannenau Brunnenweg 3, Tannenau
+Lohnperiode: 01.01.2025 - 31.12.2025 Beschäftigungsgrad: 100 %
+Ziff. Bezeichnung HF
+> bo ne
+a = a (in Ziffer 1 nicht entalten) 2 : 2'880.00
+7 Gratifikation 4080.00
+8 Bruttolohn total 96'480.00
+9 Beiträge AHVAVIEOIALVINBUV 6174.72
+
+Berufliche Vorsorge, ordentiche Benrage 4332 00
+
+11 Nettolohn
+
+13 Spesenvergütungen, pauschal 1200. 00
+
+Dieser Lohnausweis ist erfunden und dient ausschliesslich Testzwecken.
+

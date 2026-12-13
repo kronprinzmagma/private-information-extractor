@@ -1,0 +1,1152 @@
+{
+  "schema": "dok-namer-eval-v1",
+  "cloud_safe": false,
+  "abnahme": true,
+  "notes": [
+    "Erfundene Dokumente; Soll je Bestandteil (Absender, Inhalt, Monat, Ordner).",
+    "Abnahme: nur Summen, PRUEFSUMME muss stimmen."
+  ],
+  "cases": [
+    {
+      "id": "abnahme_001",
+      "file": "abnahme_001.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Quellbach"
+      ],
+      "content_any": [
+        "Lohnausweis"
+      ],
+      "date": "20251231",
+      "ordner_any": [
+        "06_Arbeit-Einkommen-Firma",
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_002",
+      "file": "abnahme_002.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Hinterwald"
+      ],
+      "content_any": [
+        "Lohnausweis"
+      ],
+      "date": "20260122",
+      "ordner_any": [
+        "06_Arbeit-Einkommen-Firma",
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_003",
+      "file": "abnahme_003.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Eichenau",
+        "Vorsorgestiftung"
+      ],
+      "content_any": [
+        "Saeule-3a",
+        "Säule 3a",
+        "3a"
+      ],
+      "date": "20260114",
+      "ordner_any": [
+        "02_Banken-Vorsorge"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_004",
+      "file": "abnahme_004.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Steinbrugg",
+        "Sparkasse"
+      ],
+      "content_any": [
+        "Vorsorgekonto",
+        "Saeule-3a",
+        "3a"
+      ],
+      "date": "20260109",
+      "ordner_any": [
+        "02_Banken-Vorsorge"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_005",
+      "file": "abnahme_005.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Roththal",
+        "Pensionskasse"
+      ],
+      "content_any": [
+        "Vorsorgeausweis"
+      ],
+      "date": "20250101",
+      "ordner_any": [
+        "02_Banken-Vorsorge"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_006",
+      "file": "abnahme_006.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Lindenmoos",
+        "Regionalbank"
+      ],
+      "content_any": [
+        "Steuerauszug",
+        "Zinsausweis"
+      ],
+      "date": "20251231",
+      "ordner_any": [
+        "02_Banken-Vorsorge",
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_007",
+      "file": "abnahme_007.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Roththal",
+        "Bank"
+      ],
+      "content_any": [
+        "Kontouebersicht",
+        "Steuerauszug",
+        "Kontoauszug"
+      ],
+      "date": "20260105",
+      "ordner_any": [
+        "02_Banken-Vorsorge"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_008",
+      "file": "abnahme_008.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Eichenau",
+        "Privatbank"
+      ],
+      "content_any": [
+        "Depotauszug"
+      ],
+      "date": "20251231",
+      "ordner_any": [
+        "02_Banken-Vorsorge"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_009",
+      "file": "abnahme_009.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Quellbach",
+        "Vermoegensverwaltung"
+      ],
+      "content_any": [
+        "Fondszusammenzug",
+        "Anlagefonds",
+        "Zusammenzug"
+      ],
+      "date": "20251231",
+      "ordner_any": [
+        "02_Banken-Vorsorge"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_010",
+      "file": "abnahme_010.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Bergbrunn",
+        "Hypothekarbank"
+      ],
+      "content_any": [
+        "Hypothekar-Zinsbescheinigung",
+        "Zinsbescheinigung",
+        "Hypothek"
+      ],
+      "date": "20260112",
+      "ordner_any": [
+        "02_Banken-Vorsorge",
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_011",
+      "file": "abnahme_011.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Steinbrugg",
+        "Sparkasse"
+      ],
+      "content_any": [
+        "Hypothekarabrechnung",
+        "Hypothek",
+        "Zinsabrechnung"
+      ],
+      "date": "20251231",
+      "ordner_any": [
+        "02_Banken-Vorsorge",
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_012",
+      "file": "abnahme_012.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Kita",
+        "Sonnenzwerge"
+      ],
+      "content_any": [
+        "Betreuungsbescheinigung",
+        "Kita"
+      ],
+      "date": "20260108",
+      "ordner_any": [
+        "07_Kinder-Bildung"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_013",
+      "file": "abnahme_013.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Tagesfamilien",
+        "Roththal"
+      ],
+      "content_any": [
+        "Betreuungsbestaetigung",
+        "Betreuungskosten",
+        "Bestaetigung"
+      ],
+      "date": "20260120",
+      "ordner_any": [
+        "07_Kinder-Bildung"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_014",
+      "file": "abnahme_014.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Bergbrunn",
+        "Krankenkasse"
+      ],
+      "content_any": [
+        "Praemienuebersicht",
+        "Praemienbescheinigung",
+        "Praemien"
+      ],
+      "date": "20260117",
+      "ordner_any": [
+        "03_Gesundheit-Krankenkasse"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_015",
+      "file": "abnahme_015.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Eichenau",
+        "Gesundheitskasse"
+      ],
+      "content_any": [
+        "Leistungsabrechnung",
+        "Jahresabrechnung"
+      ],
+      "date": "20260131",
+      "ordner_any": [
+        "03_Gesundheit-Krankenkasse"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_016",
+      "file": "abnahme_016.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Waldkinder",
+        "Stiftung"
+      ],
+      "content_any": [
+        "Spendenbestaetigung",
+        "Spende"
+      ],
+      "date": "20251205",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges",
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_017",
+      "file": "abnahme_017.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Turnverein",
+        "Lindenmoos"
+      ],
+      "content_any": [
+        "Sammelbestaetigung",
+        "Spenden",
+        "Spendenbestaetigung"
+      ],
+      "date": "20260110",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges",
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_018",
+      "file": "abnahme_018.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Akademie",
+        "Steinbrugg"
+      ],
+      "content_any": [
+        "Rechnung",
+        "Weiterbildung",
+        "Kursrechnung"
+      ],
+      "date": "20250402",
+      "ordner_any": [
+        "07_Kinder-Bildung",
+        "09_Einkaeufe-Mitgliedschaften",
+        "06_Arbeit-Einkommen-Firma"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_019",
+      "file": "abnahme_019.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Halbeisen",
+        "Haustechnik"
+      ],
+      "content_any": [
+        "Rechnung"
+      ],
+      "date": "20250828",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie",
+        "09_Einkaeufe-Mitgliedschaften"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_020",
+      "file": "abnahme_020.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Wolfensperg",
+        "Dachdeckerei"
+      ],
+      "content_any": [
+        "Rechnung"
+      ],
+      "date": "20250730",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie",
+        "09_Einkaeufe-Mitgliedschaften"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_021",
+      "file": "abnahme_021.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Lindenmoos",
+        "Energie"
+      ],
+      "content_any": [
+        "Stromrechnung",
+        "Rechnung"
+      ],
+      "date": "20251014",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_022",
+      "file": "abnahme_022.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Telekom",
+        "Bergwind"
+      ],
+      "content_any": [
+        "Mahnung",
+        "2-Mahnung"
+      ],
+      "date": "20260306",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie",
+        "09_Einkaeufe-Mitgliedschaften"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_023",
+      "file": "abnahme_023.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Weitblick",
+        "Hausratversicherung"
+      ],
+      "content_any": [
+        "Praemienrechnung",
+        "Versicherungsausweis",
+        "Police"
+      ],
+      "date": "20251202",
+      "ordner_any": [
+        "04_Versicherungen"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_024",
+      "file": "abnahme_024.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Fischereiverein",
+        "Seeberg"
+      ],
+      "content_any": [
+        "Mitgliederbeitrag",
+        "Beitragsrechnung"
+      ],
+      "date": "20260105",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_025",
+      "file": "abnahme_025.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Primarschule",
+        "Tannenau"
+      ],
+      "content_any": [
+        "Elternbrief",
+        "Klassenlager"
+      ],
+      "date": "20251118",
+      "ordner_any": [
+        "07_Kinder-Bildung"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_026",
+      "file": "abnahme_026.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Gemeindeverwaltung",
+        "Roththal"
+      ],
+      "content_any": [
+        "Hundesteuer",
+        "Rechnung"
+      ],
+      "date": "20260127",
+      "ordner_any": [
+        "01_Steuern-Behoerden",
+        "09_Einkaeufe-Mitgliedschaften"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_027",
+      "file": "abnahme_027.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Strassenverkehrsamt",
+        "Roththal"
+      ],
+      "content_any": [
+        "Motorfahrzeugsteuer",
+        "Rechnung"
+      ],
+      "date": "20251210",
+      "ordner_any": [
+        "08_Auto-Mobilitaet",
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_028",
+      "file": "abnahme_028.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Zahnarztpraxis",
+        "Birkner"
+      ],
+      "content_any": [
+        "Rechnung",
+        "Zahnarztrechnung"
+      ],
+      "date": "20251022",
+      "ordner_any": [
+        "03_Gesundheit-Krankenkasse"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_029",
+      "file": "abnahme_029.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Garage",
+        "Bergsicht"
+      ],
+      "content_any": [
+        "Rechnung",
+        "Servicerechnung"
+      ],
+      "date": "20251103",
+      "ordner_any": [
+        "08_Auto-Mobilitaet"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_030",
+      "file": "abnahme_030.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Fitness",
+        "Aktivpunkt"
+      ],
+      "content_any": [
+        "Kuendigungsbestaetigung",
+        "Kuendigung",
+        "Bestaetigung"
+      ],
+      "date": "20250902",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_031",
+      "file": "abnahme_031.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Verkehrsverbund",
+        "Berg"
+      ],
+      "content_any": [
+        "Abonnement",
+        "Rechnung",
+        "Jahresabonnement"
+      ],
+      "date": "20251120",
+      "ordner_any": [
+        "08_Auto-Mobilitaet",
+        "09_Einkaeufe-Mitgliedschaften"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_032",
+      "file": "abnahme_032.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Service",
+        "Roththal"
+      ],
+      "content_any": [
+        "Facture",
+        "Eau",
+        "Wasserrechnung"
+      ],
+      "date": "20260114",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie",
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_033",
+      "file": "abnahme_033.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Klarnet"
+      ],
+      "content_any": [
+        "Rechnung",
+        "Internetrechnung"
+      ],
+      "date": "20260201",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie",
+        "09_Einkaeufe-Mitgliedschaften"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_034",
+      "file": "abnahme_034.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Gemeindebibliothek",
+        "Hinterwald"
+      ],
+      "content_any": [
+        "Erinnerung",
+        "Mahnung",
+        "Medien"
+      ],
+      "date": "20251027",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "01_Steuern-Behoerden",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_035",
+      "file": "abnahme_035.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Praxis",
+        "Lindegger"
+      ],
+      "content_any": [
+        "Rechnung",
+        "Arztrechnung"
+      ],
+      "date": "20251112",
+      "ordner_any": [
+        "03_Gesundheit-Krankenkasse"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_036",
+      "file": "abnahme_036.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Mittagstisch",
+        "Tannenau"
+      ],
+      "content_any": [
+        "Abrechnung",
+        "Mittagstisch"
+      ],
+      "date": "20251201",
+      "ordner_any": [
+        "07_Kinder-Bildung",
+        "09_Einkaeufe-Mitgliedschaften"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_037",
+      "file": "abnahme_037.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Northwind",
+        "Hosting"
+      ],
+      "content_any": [
+        "Payment-reminder",
+        "Reminder",
+        "Zahlungserinnerung"
+      ],
+      "date": "20260309",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_038",
+      "file": "abnahme_038.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Journal",
+        "Val"
+      ],
+      "content_any": [
+        "Confirmation",
+        "Abonnement"
+      ],
+      "date": "20251104",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_039",
+      "file": "abnahme_039.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Gaestehaus",
+        "Bergblick"
+      ],
+      "content_any": [
+        "Hotelrechnung",
+        "Rechnung"
+      ],
+      "date": "20250817",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_040",
+      "file": "abnahme_040.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Quellbach",
+        "Liegenschaftenverwaltung"
+      ],
+      "content_any": [
+        "Nebenkostenabrechnung"
+      ],
+      "date": "20260209",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_041",
+      "file": "abnahme_041.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Wüthrich",
+        "Wuethrich",
+        "Florian"
+      ],
+      "content_any": [
+        "Kaufbestaetigung",
+        "Kaufvertrag",
+        "Velo"
+      ],
+      "date": "20250612",
+      "ordner_any": [
+        "08_Auto-Mobilitaet",
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_042",
+      "file": "abnahme_042.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Dorfbote",
+        "Steinbrugg"
+      ],
+      "content_any": [
+        "Mitteilungen",
+        "Quartier",
+        "Dorfbote"
+      ],
+      "date": "20251010",
+      "ordner_any": [
+        "99_Sonstiges",
+        "09_Einkaeufe-Mitgliedschaften",
+        "01_Steuern-Behoerden"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_043",
+      "file": "abnahme_043.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Haldimann",
+        "Vermieter"
+      ],
+      "content_any": [
+        "Quittung",
+        "Mietkaution",
+        "Kaution"
+      ],
+      "date": "20251001",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_044",
+      "file": "abnahme_044.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Rohner",
+        "Spesenabrechnung"
+      ],
+      "content_any": [
+        "Spesenabrechnung",
+        "Spesen"
+      ],
+      "date": "20250930",
+      "ordner_any": [
+        "06_Arbeit-Einkommen-Firma"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_045",
+      "file": "abnahme_045.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Eigentuemerversammlung",
+        "Birkenweg"
+      ],
+      "content_any": [
+        "Protokoll",
+        "Eigentuemerversammlung"
+      ],
+      "date": "20250327",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_046",
+      "file": "abnahme_046.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Alpenkorb",
+        "Supermarkt"
+      ],
+      "content_any": [
+        "Kassenbon",
+        "Quittung"
+      ],
+      "date": "20260118",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_047",
+      "file": "abnahme_047.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Taxi",
+        "Rapide"
+      ],
+      "content_any": [
+        "Recu",
+        "Taxi",
+        "Course"
+      ],
+      "date": "20251222",
+      "ordner_any": [
+        "08_Auto-Mobilitaet",
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_048",
+      "file": "abnahme_048.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Parkhaus",
+        "Zentrum"
+      ],
+      "content_any": [
+        "Parkticket",
+        "Parkhaus",
+        "Quittung"
+      ],
+      "date": "20251213",
+      "ordner_any": [
+        "08_Auto-Mobilitaet",
+        "99_Sonstiges",
+        "09_Einkaeufe-Mitgliedschaften"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_049",
+      "file": "abnahme_049.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Blumen",
+        "Lindenhof"
+      ],
+      "content_any": [
+        "Lieferschein"
+      ],
+      "date": "20250411",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_050",
+      "file": "abnahme_050.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Frei-Schneider",
+        "Frei",
+        "Janine"
+      ],
+      "content_any": [
+        "Kuendigung",
+        "Mietvertrag"
+      ],
+      "date": "20260228",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_051",
+      "file": "abnahme_051.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Strub",
+        "Rosmarie"
+      ],
+      "content_any": [
+        "Vollmacht"
+      ],
+      "date": "20260205",
+      "ordner_any": [
+        "10_Persoenliches-Recht"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_052",
+      "file": "abnahme_052.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Malerei",
+        "Rüegsegger",
+        "Ruegsegger"
+      ],
+      "content_any": [
+        "Kostenvoranschlag",
+        "Offerte"
+      ],
+      "date": "20260303",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie",
+        "09_Einkaeufe-Mitgliedschaften"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_053",
+      "file": "abnahme_053.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Greenfield",
+        "Outdoor"
+      ],
+      "content_any": [
+        "Order-Confirmation",
+        "Bestellbestaetigung",
+        "Order"
+      ],
+      "date": "20260119",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_054",
+      "file": "abnahme_054.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Zbinden",
+        "Kevin"
+      ],
+      "content_any": [
+        "Stundenabrechnung",
+        "Gartenarbeiten"
+      ],
+      "date": "20250531",
+      "ordner_any": [
+        "05_Wohnen-Haushalt-Energie",
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_055",
+      "file": "abnahme_055.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Pfister-Amrein",
+        "Pfister",
+        "Marina"
+      ],
+      "content_any": [
+        "Schadenmeldung",
+        "Haftpflicht"
+      ],
+      "date": "20250910",
+      "ordner_any": [
+        "04_Versicherungen"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_056",
+      "file": "abnahme_056.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Zumbach",
+        "Armin"
+      ],
+      "content_any": [
+        "Fahrtenliste",
+        "Fahrten"
+      ],
+      "date": "20251031",
+      "ordner_any": [
+        "08_Auto-Mobilitaet",
+        "06_Arbeit-Einkommen-Firma",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_057",
+      "file": "abnahme_057.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Association",
+        "Amis"
+      ],
+      "content_any": [
+        "Recu",
+        "Cotisation"
+      ],
+      "date": "20260120",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_058",
+      "file": "abnahme_058.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Mara",
+        "Notiz"
+      ],
+      "content_any": [
+        "Notiz",
+        "Darlehen"
+      ],
+      "date": "20251209",
+      "ordner_any": [
+        "99_Sonstiges",
+        "10_Persoenliches-Recht"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_059",
+      "file": "abnahme_059.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Elternverein",
+        "Hinterwald"
+      ],
+      "content_any": [
+        "Kassabuch",
+        "Zusammenzug"
+      ],
+      "date": "20250731",
+      "ordner_any": [
+        "07_Kinder-Bildung",
+        "09_Einkaeufe-Mitgliedschaften",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    },
+    {
+      "id": "abnahme_060",
+      "file": "abnahme_060.txt",
+      "input_type": "text",
+      "sender_any": [
+        "Töpferkurs",
+        "Toepferkurs",
+        "Tannenau"
+      ],
+      "content_any": [
+        "Anmeldebestaetigung",
+        "Kurs"
+      ],
+      "date": "20260112",
+      "ordner_any": [
+        "09_Einkaeufe-Mitgliedschaften",
+        "07_Kinder-Bildung",
+        "99_Sonstiges"
+      ],
+      "date_source": "document"
+    }
+  ]
+}
